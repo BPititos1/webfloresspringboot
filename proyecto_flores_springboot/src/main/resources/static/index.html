@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El mundo de las flores</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <h1>🌸 El mundo de las flores 🌸</h1>
+    <p>Descubre la belleza y variedad de la naturaleza</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="flores.html">Pantalla 1: Flores</a>
+    <a href="cuidados.html">Pantalla 2: Cuidados</a>
+</nav>
+
+<main>
+    <section class="hero">
+        <h2>¡Bienvenidos al jardín!</h2>
+        <p>Las flores llenan nuestro mundo de colores, aromas y belleza.
+           En esta web conocerás diferentes flores y aprenderás a cuidarlas.</p>
+    </section>
+
+    <section class="carrusel">
+        <h2>🌷 Descubre diferentes flores</h2>
+        <img id="imagen" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900"
+             alt="Flores de colores">
+        <h3 id="nombre">Tulipanes</h3>
+        <p id="descripcion">Los tulipanes destacan por sus diferentes colores y formas.</p>
+        <div class="botones">
+            <button type="button" onclick="anterior()">❮ Anterior</button>
+            <button type="button" onclick="siguiente()">Siguiente ❯</button>
+        </div>
+    </section>
+</main>
+
+<footer><p>🌸 El mundo de las flores 🌸</p></footer>
+<script src="js/carrusel.js"></script>
+</body>
+</html>

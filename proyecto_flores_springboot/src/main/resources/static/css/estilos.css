@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8fa;
+    color: #51434a;
+    line-height: 1.6;
+}
+
+header {
+    background: #e9b9ce;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 { margin: 0; }
+
+nav {
+    background: #f6dce7;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 12px;
+    color: #744b60;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover { color: #c45c88; text-decoration: underline; }
+
+main { padding: 25px 18px; }
+
+.hero {
+    max-width: 850px;
+    margin: 15px auto 35px;
+    padding: 45px 20px;
+    text-align: center;
+    background: #fceaf1;
+    border-radius: 18px;
+}
+
+h2 {
+    color: #bd668b;
+    text-align: center;
+}
+
+.carrusel {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px #ead5df;
+}
+
+.carrusel img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.carrusel h3, .tarjeta h3, .flor h3 { color: #bd668b; }
+
+button {
+    background: #c77d9e;
+    color: white;
+    border: 0;
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover { background: #a9577d; }
+
+.contenedor {
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.tarjeta {
+    background: white;
+    width: 270px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ead5df;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.flor {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin: 25px 0;
+    padding: 22px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px #ead5df;
+}
+
+.flor img {
+    width: 280px;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.flor div { flex: 1; min-width: 230px; }
+.flor li { margin-bottom: 8px; }
+.nota { text-align: center; font-style: italic; }
+
+footer {
+    background: #e9b9ce;
+    color: #694657;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+    .flor img { width: 100%; }
+    .carrusel img { height: 220px; }
+}
